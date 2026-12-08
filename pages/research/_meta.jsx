@@ -1,3 +1,8 @@
 export default {
-  nova: 'Nova: Recursive Zero-Knowledge Arguments from Folding Schemes',
+  nova: 'Nova',
+  supernova: 'SuperNova',
+  hypernova: 'HyperNova',
+  protostar: 'PortoStar',
+  nebula: 'Nebula',
+  sip: 'Streaming Interactive Proof',
 }
