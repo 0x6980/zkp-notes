@@ -3,6 +3,6 @@ export default {
   supernova: 'SuperNova',
   hypernova: 'HyperNova',
   protostar: 'PortoStar',
-  Nebula: 'Nebula',
+  nebula: 'Nebula',
   sip: 'Streaming Interactive Proof',
 }
